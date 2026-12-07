@@ -3,17 +3,30 @@
 class Unpushed < Formula
   desc "Overview of unpushed commits across many git checkouts"
   homepage "https://github.com/pie-ai/unpushed"
-  version "0.4.0"
+  version "0.5.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-aarch64-apple-darwin.tar.gz"
-      sha256 "530a837cbb15772471187aa976635fb97996259f45271c5b5ab677ca109d9e3d"
+      sha256 "72b716a62bb313f8f9c4e5e5f23f3791c9f530e05c4a95c6c22139663b3cf885"
     end
     on_intel do
       url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-x86_64-apple-darwin.tar.gz"
-      sha256 "a5ec55081ea87de13744a40f8c6b1bbcb3b672193294d81083aaa526ef063db9"
+      sha256 "63e317a17666a4f68df385f70ec2ec401b85a0293d8151f3f6cf98feab099f02"
+    end
+  end
+
+  # Homebrew on Linux. The same statically linked musl binaries the Debian
+  # packages carry, so there is nothing to depend on.
+  on_linux do
+    on_arm do
+      url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "455a33ee56d0dd3350b5699bc0327643c47d05760c58df93b870cd1a1ad77f20"
+    end
+    on_intel do
+      url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5718f489945a9ddf7310a92bcfbe507887cd3cffe9ca35d8e8420ead853af25c"
     end
   end
 
