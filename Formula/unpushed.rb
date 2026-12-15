@@ -3,17 +3,17 @@
 class Unpushed < Formula
   desc "Overview of unpushed commits across many git checkouts"
   homepage "https://github.com/pie-ai/unpushed"
-  version "0.7.0"
+  version "0.8.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-aarch64-apple-darwin.tar.gz"
-      sha256 "1310a582f2b9f8d08856f1ea8ae64f8462c6fe45a053bc1a1c8bef7f373a62b2"
+      sha256 "3b41a482f868df6f1bee0b7d1f128f76953bf580557e85830117ec609d8ff37f"
     end
     on_intel do
       url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-x86_64-apple-darwin.tar.gz"
-      sha256 "c2dda3eeb63a57fe4187492127487811b4ce6b4d4f6414bf289cfd7fc6c1022a"
+      sha256 "64d83500b14f81002784083f402808fcbcd2b875d09df3a26429a49b093ade34"
     end
   end
 
@@ -22,11 +22,11 @@ class Unpushed < Formula
   on_linux do
     on_arm do
       url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a1db3e1e6f8c6be56f22d2d26e711bd5239413e6915bea828b32daa45c49f7fd"
+      sha256 "af4d7a82e4e64bb351ab18dd47c1894f2b4e1aeec0d8180701f48f4d8b7589fd"
     end
     on_intel do
       url "https://github.com/pie-ai/unpushed/releases/download/v#{version}/unpushed-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a9bf3a3c812de0ae2dd8afca8627445de5174688b69da0d539a4e6c29e7970a9"
+      sha256 "def2c5241ff5dc81a6b39257d1b08c06bef5634605c6407fc44879f82a2ad099"
     end
   end
 
